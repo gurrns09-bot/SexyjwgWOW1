@@ -1,1 +1,18 @@
-# SexyjwgWOW1
+plt.figure(figsize=(8, 5))
+df['AGE'].value_counts().sort_index().plot(kind='bar', color='skyblue')
+plt.title('Age Distribution (나이별 인원)', fontsize=14)
+plt.xlabel('Age (나이)')
+plt.ylabel('Count (인원)')
+plt.show()
+
+plt.figure(figsize=(6, 5))
+df['GENDER'].value_counts().plot(kind='bar', color=['lightblue', 'pink'])
+plt.title('Gender (성별)', fontsize=14)
+plt.xticks(rotation=0)
+plt.show()
+
+plt.figure(figsize=(6, 5))
+df['LUNG_CANCER'].value_counts().plot(kind='bar', color=['orange', 'green'])
+plt.title('Lung Cancer (폐암 여부)', fontsize=14)
+plt.xticks(rotation=0)
+plt.show()
